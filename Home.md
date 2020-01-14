@@ -1,4 +1,4 @@
-![](https://ibb.co/9rXmd1V)
+![](https://i.ibb.co/RDnGJsB/ata-logo.jpg)
 Welcome to the Advance-Tool-for-Android-ADB-Tool wiki!
 
 - Strange outputs?
