@@ -1,4 +1,4 @@
-![](https://ibb.co/7JGdZ8n)
+![](https://i.ibb.co/FbBLyN5/ata-logo.jpg)
 
 Welcome to the Advance-Tool-for-Android-ADB-Tool wiki!
 
